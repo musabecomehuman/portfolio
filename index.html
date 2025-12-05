@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Musa Karimov — Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+        <div class="brand">
+            <div class="avatar">MK</div>
+            <div>
+            <h1>Musa Karimov</h1>
+            <div class="role">Mobile & Java Developer • Cyber Security student</div>
+            </div>
+        </div>
+        <nav>
+            <button class="btn" id="downloadBtn">Download CV</button>
+            <button class="btn" id="contactBtn">Contact</button>
+        </nav>
+        </header>
+
+        <div class="layout">
+        <aside class="card sidebar">
+            <div class="section-title">Contact</div>
+            <div class="contact">
+            <div class="chip">📧 <span id="emailText">musakerimov228@gmail.com</span> <button class="btn" id="copyEmail" style="margin-left:8px;padding:6px 8px;font-size:13px">Copy</button></div>
+            <div class="chip">📞 +994 55 476 9700</div>
+            <div class="chip">📍 Baku, Azerbaijan</div>
+            </div>
+
+            <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+            <div class="section-title">Languages</div>
+            <div class="skills">
+            <div class="skill">Azerbaijani — Native</div>
+            <div class="skill">Russian — Native</div>
+            <div class="skill">English — Fluent</div>
+            </div>
+
+            <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+            <div class="section-title">Technical skills</div>
+            <div class="skills" style="margin-top:8px">
+            <div class="skill">Dart / Flutter</div>
+            <div class="skill">Java / Android SDK</div>
+            <div class="skill">Firebase / Google Cloud</div>
+            <div class="skill">Spring Boot / Hibernate</div>
+            <div class="skill">Microservices / Docker / Jenkins</div>
+            <div class="skill">Web scraping / APIs</div>
+            </div>
+
+            <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+            <div class="section-title">Education</div>
+            <div class="chip">Azerbaijan State Oil & Industry University — BSc Cyber Security (2024–2028)</div>
+
+        </aside>
+
+        <main>
+            <section class="card hero">
+            <div class="intro">
+                <h2 style="margin-top:0">Profile</h2>
+                <p>Mobile and Java Developer with a strong foundation in Cyber Security, currently pursuing a Bachelor (2024–2028). Experienced building cross-platform apps with Flutter and native Android with Java — including a taxi app and a task manager using Firebase for realtime data. Optimized app performance, integrated with backend systems and implemented UX features like offline access and push notifications. Passionate about security, automation and building reliable user-oriented applications.</p>
+
+                <div class="actions">
+                <a class="btn" href="#projects">Projects</a>
+                <button class="btn" id="hireBtn">Hire / Contact</button>
+                </div>
+            </div>
+            <div style="min-width:220px">
+                <h3 style="margin:0 0 8px 0">Quick facts</h3>
+                <div class="chip">Worked at: Legamed (Dec 2023 — Jun 2024)</div>
+                <div style="height:12px"></div>
+                <div class="chip">Optimized app load time by 25%</div>
+                <div class="chip" style="margin-top:8px">Personal projects: Taxi app, Task manager</div>
+            </div>
+            </section>
+
+            <section class="card experience" style="margin-top: 16px;">
+            <h3 style="margin-top:0">Work experience</h3>
+            <div class="item">
+                <div class="company">Mobile developer — Legamed (legamed21.ru)</div>
+                <div class="period">Dec 2023 — Jun 2024</div>
+                <div class="desc">Developed a cross-platform mobile application using Dart/Flutter; integrated with Java backend and 1C DB; implemented push notifications and offline access; reduced loading time by 25%.</div>
+            </div>
+            </section>
+
+            <div class="grid">
+            <section class="card projects" id="projects">
+                <h3 style="margin-top:0">Projects</h3>
+                <div class="proj" tabindex="0">
+                <h4>Taxi App</h4>
+                <p>Cross-platform ride-hailing app made with Flutter. Realtime booking and Firebase-backed location updates and chat.</p>
+                </div>
+
+                <div style="height:12px"></div>
+
+                <div class="proj" tabindex="0">
+                <h4>Task Manager</h4>
+                <p>Android task manager app with offline-first sync using Firebase and background workers to keep data consistent.</p>
+                </div>
+
+                <div style="height:12px"></div>
+
+                <div class="proj" tabindex="0">
+                <h4>Web integration — Legamed</h4>
+                <p>Integrated Flutter app with Java backend and 1C database to provide smooth user workflows and data sync.</p>
+                </div>
+
+                <div style="margin-top:12px;display:flex;gap:8px">
+                <button class="btn" id="filterBtn">Filter projects</button>
+                <button class="btn" id="viewMore">View more</button>
+                </div>
+            </section>
+
+            <section class="card" style="min-height:180px">
+                <h3 style="margin-top:0">About education & interests</h3>
+                <p style="color:var(--muted)">Studying Cyber Security at ASOIU (taught in English). Interests include cybersecurity, automation and finance. Continually expanding technical skills in vulnerabilities, risk analysis and best practices.</p>
+
+                <h4 style="margin-top:12px">Tools & workflow</h4>
+                <p style="color:var(--muted)">Development with Git, CI (Jenkins), Docker for containerization, and monitoring for stable deployments. Experience integrating cloud services (Firebase, Google Cloud).</p>
+            </section>
+            </div>
+
+            <footer class="card">
+            <div>© <span id="year"></span> Musa Karimov — portfolio. <button class="btn" id="downloadSmall">Download CV</button></div>
+            </footer>
+        </main>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Copied!</div>
+</body>
+</html>
